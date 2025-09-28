@@ -1,0 +1,17 @@
+/* Global styles for Trackiffy */
+body {
+  font-family: 'Inter', 'Roboto', 'SF Pro', sans-serif;
+  background: #F8F8F8;
+  color: #1C1C1E;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --primary: #007AFF;
+  --secondary: #34C759;
+  --success: #34C759;
+  --warning: #FFD60A;
+  --error: #FF3B30;
+  --light-bg: #FFFFFF;
+  --dark-bg: #1C1C1E;
+}
